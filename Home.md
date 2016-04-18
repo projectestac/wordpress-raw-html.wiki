@@ -1,2 +1,2 @@
 * Official plugin page: https://wordpress.org/plugins/raw-html/
-* Catalan translation located at: https://translate.wordpress.org/locale/ca/default/wp-plugins/raw-html (pendent verificar si s'agafa d'aquí l'idioma)
+* Added localization support to this plugin
